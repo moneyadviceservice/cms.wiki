@@ -1,5 +1,3 @@
-# CMS Components
-
 ## JavaScript
 
 ### [CharacterCounter](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/CharacterCounter.js)
