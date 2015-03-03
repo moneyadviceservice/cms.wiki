@@ -106,12 +106,19 @@ Submits a form when a `<select>` box value is changed.
 * Accessibility tested [n] - But shouldn't provide any accessibility concerns.
 * CMS only [n]
 
-## SnippetInserter
-(https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/SnippetInserter.js)
+## [SnippetInserter](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/SnippetInserter.js)
 
-Inserts a text snippet (from [https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/snippets/snippets-model.js) into a `<textarea>` at the cursor location.
+Inserts a text snippet (from [snippets model](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/snippets/snippets-model.js)) into a `<textarea>` at the cursor location.
 
 * Tests [y]
+* Accessibility tested [n]
+* CMS only [n]
+
+## [StickyElements](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/StickyElements.js)
+
+Wrapper class for [fixed-sticky](https://github.com/filamentgroup/fixed-sticky).
+
+* Tests [n]
 * Accessibility tested [n]
 * CMS only [n]
 
@@ -142,13 +149,11 @@ Used to filter events from `eventsWithPromises`.
 
 mastalk/
 snippets-model.js
-Scheduler.js
 scribe/
 scribe-plugin-image-inserter.js
 scribe-plugin-linkeditor.js
 scribe-plugin-mastalk.js
 
-SnippetInserter.js
 StickyElements.js
 TagManager.js
 Tags.js
