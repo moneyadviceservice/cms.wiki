@@ -1,5 +1,4 @@
-
-Image previews for these components can be found within this repo.
+[Living styleguide](http://0.0.0.0:3000/styleguide) displays examples of all CSS components.
 
 ## [Toggle](https://github.com/moneyadviceservice/cms/blob/master/app/assets/stylesheets/comfortable_mexican_sofa/admin/components/_toggle.scss)
 
