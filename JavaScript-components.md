@@ -93,7 +93,7 @@ A dynamic tooltip component. Extends Collapsable. Used on CMS for inline menus/a
 
 ## [Scheduler](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/Scheduler.js)
 
-Gets the schedule article form data.
+Gets the schedule data from the Article form.
 
 * Tests [n]
 * Accessibility tested [n]
