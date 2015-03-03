@@ -1,3 +1,7 @@
+## [AutoComplete](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/AutoComplete.js)
+
+Wrapper class for Chosen autocomplete library.
+
 ## [CharacterCounter](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/CharacterCounter.js)
 
 Displays characters remaining from a given total. Used with form inputs. Adds classes when active/above/below/equal the total character allowance.
@@ -29,6 +33,48 @@ Removes a class from an element after a set duration. On the CMS it is used in [
 * Accessibility tested [n]
 * CMS only [n]
 
+## [ImageManager](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/ImageManager.js)
+
+Manages the state of the Image Dialog on the CMS.
+
+* Tests [y]
+* Accessibility tested [n]
+* CMS only [y]
+
+Extension of [InsertManager](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/InsertManager.js).
+
+Manages the state of the Insert Link and Insert Image Dialogs on the CMS.
+
+* Tests [y]
+* Accessibility tested [n]
+* CMS only [y]
+
+## [LinkManager](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/LinkManager.js)
+
+Manages the state of the Insert Link Dialog on the CMS.
+
+Extension of [InsertManager](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/InsertManager.js).
+
+* Tests [y]
+* Accessibility tested [n]
+* CMS only [y]
+
+## [ListSorter](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/ListSorter.js)
+
+Enables drag 'n' drop sorting of a list (via [HTML5Sortable](https://github.com/voidberg/html5sortable)) and saves sorted list to an array within a `<input>` field, ready for passing to the backend.
+
+* Tests [y]
+* Accessibility tested [n]
+* CMS only [n]
+
+## [MASEditor](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/MASEditor.js)
+
+Enables the article editor and its dependencies.
+
+* Tests [y]
+* Accessibility tested [n]
+* CMS only [y]
+
 ## [MirrorInputValue](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/MirrorInputValue.js)
 
 Mirrors the entered value of an `<input>` into a target `<input>`. If the target `<input>` is updated, then the link between the two is broken and any further updates aren't copied into the target. This is used on the CMS to auto-populate the Meta title input when the user enters an Article title. The link breaking could be made an optional and controlled via the component's config.
@@ -45,11 +91,28 @@ A dynamic tooltip component. Extends Collapsable. Used on CMS for inline menus/a
 * Accessibility tested [n] - Has accessibility from Collapsable but needs further review.
 * CMS only [n]
 
+## [Scheduler](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/Scheduler.js)
+
+Gets the schedule article form data.
+
+* Tests [n]
+* Accessibility tested [n]
+* CMS only [y]
+
 ## [SelectSubmitter](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/SelectSubmitter.js)
 Submits a form when a `<select>` box value is changed.
 
 * Tests [y]
 * Accessibility tested [n] - But shouldn't provide any accessibility concerns.
+* CMS only [n]
+
+## SnippetInserter
+(https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/SnippetInserter.js)
+
+Inserts a text snippet (from [https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/snippets/snippets-model.js) into a `<textarea>` at the cursor location.
+
+* Tests [y]
+* Accessibility tested [n]
 * CMS only [n]
 
 ## [URLToggler](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/SelectSubmitter.js)
@@ -75,12 +138,8 @@ Displays a live word count. This is currently restricted to a `contentEditable` 
 Used to filter events from `eventsWithPromises`.
 
 ## To be added
-AutoComplete.js
-ImageManager.js
-InsertManager.js
-LinkManager.js
-ListSorter.js
-MASEditor.js
+
+
 mastalk/
 snippets-model.js
 Scheduler.js
