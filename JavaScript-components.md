@@ -122,6 +122,22 @@ Wrapper class for [fixed-sticky](https://github.com/filamentgroup/fixed-sticky).
 * Accessibility tested [n]
 * CMS only [n]
 
+## [TagManager](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/TagManager.js)
+
+Manages the Delete Tag Dialog.
+
+* Tests [y]
+* Accessibility tested [n]
+* CMS only [y]
+
+## [URLFormatter](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/URLFormatter.js)
+
+Generates a slug based on the Article title and Article Page type and updates the slug input box.
+
+* Tests [y]
+* Accessibility tested [n]
+* CMS only [y]
+
 ## [URLToggler](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/SelectSubmitter.js)
 
 Changes the URL of the page based on which radio button is selected. In the CMS this is used in conjunction with the CSS toggle button component, but they can be used independently of one another.
@@ -138,23 +154,34 @@ Displays a live word count. This is currently restricted to a `contentEditable` 
 * Accessibility tested [n]
 * CMS only [n]
 
+## Custom [Scribe](https://github.com/guardian/scribe) plugins
+
+### [scribe-plugin-image-inserter](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/scribe/scribe-plugin-image-inserter.js)
+
+Inserts an image into an article.
+
+* Tests [n]
+* Accessibility tested [n]
+* CMS only [y]
+
+### [scribe-plugin-linkeditor](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/scribe/scribe-plugin-linkeditor.js)
+
+Formats and inserts a link into an article.
+
+* Tests [n]
+* Accessibility tested [n]
+* CMS only [y]
+
+### [scribe-plugin-mastalk](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/scribe/scribe-plugin-mastalk.js)
+
+Inserts snippets from [snippets model](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/mastalk/snippets-model.js) into an article.
+
+* Tests [n]
+* Accessibility tested [n]
+* CMS only [y]
+
 ## Utilities
 
 [filterEvent](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/utils/filterEvent.js)
 
 Used to filter events from `eventsWithPromises`.
-
-## To be added
-
-
-mastalk/
-snippets-model.js
-scribe/
-scribe-plugin-image-inserter.js
-scribe-plugin-linkeditor.js
-scribe-plugin-mastalk.js
-
-StickyElements.js
-TagManager.js
-Tags.js
-utils
