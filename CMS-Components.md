@@ -7,9 +7,7 @@
 Displays characters remaining from a given total. Used with form inputs. Adds classes when active/above/below/equal the total character allowance.
 
 Tests [y]
-
 Accessibility tested [n]
-
 CMS only [n]
 
 ### [Dialog](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/Dialog.js)
