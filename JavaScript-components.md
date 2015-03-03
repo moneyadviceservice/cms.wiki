@@ -35,13 +35,13 @@ Removes a class from an element after a set duration. On the CMS it is used in [
 
 ## [ImageManager](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/ImageManager.js)
 
-Manages the state of the Image Dialog on the CMS.
+Manages the state of the Image Dialog on the CMS. Extension of [InsertManager](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/InsertManager.js).
 
 * Tests [y]
 * Accessibility tested [n]
 * CMS only [y]
 
-Extension of [InsertManager](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/InsertManager.js).
+## [InsertManager](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/InsertManager.js)
 
 Manages the state of the Insert Link and Insert Image Dialogs on the CMS.
 
@@ -51,9 +51,7 @@ Manages the state of the Insert Link and Insert Image Dialogs on the CMS.
 
 ## [LinkManager](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/LinkManager.js)
 
-Manages the state of the Insert Link Dialog on the CMS.
-
-Extension of [InsertManager](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/InsertManager.js).
+Manages the state of the Insert Link Dialog on the CMS. Extension of [InsertManager](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/InsertManager.js).
 
 * Tests [y]
 * Accessibility tested [n]
