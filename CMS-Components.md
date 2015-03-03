@@ -60,10 +60,8 @@ Submits a form when a `<select>` box value is changed.
 
 Changes the URL of the page based on which radio button is selected. In the CMS this is used in conjunction with the CSS toggle button component, but they can be used independently of one another.
 
-Tests [n]
-
+* Tests [n]
 * Accessibility tested [n] - But shouldn't provide any accessibility concerns.
-
 * CMS only [n]
 
 ### [WordCount](https://github.com/moneyadviceservice/cms/blob/master/app/assets/javascripts/comfortable_mexican_sofa/admin/modules/WordCount.js)
