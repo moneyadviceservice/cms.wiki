@@ -1,1 +1,1 @@
-* [Front-end Components](https://github.com/moneyadviceservice/cms/wiki/CMS-Components)
+* [Front-end Components](https://github.com/moneyadviceservice/cms/wiki/Front-end-Components)
